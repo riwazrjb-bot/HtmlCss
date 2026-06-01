@@ -1,0 +1,16 @@
+body{
+    background-color: black;
+}
+h1{
+    font-family: "press Start 2P", "consolas", sans-serif;
+    color: white;
+}
+p{
+    background-color: aqua;
+    /*If the first font dosent work on the system the secon one will*/
+    font-family: "consolas", sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 18px ;
+    text-decoration: dotted underline;
+}

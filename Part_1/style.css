@@ -1,0 +1,15 @@
+p{
+    background-color: gray;
+    color: white;
+}
+/*use # to target an id*/ 
+#p1{
+    color: brown;
+}
+#p2{
+    color:orange;
+}
+/*use . infront of class name to taret it*/
+.FL{
+    color: tomato;
+}
