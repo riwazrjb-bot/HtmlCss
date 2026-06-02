@@ -1,0 +1,27 @@
+body{
+    /*background-color: blue; -- Use this for static soild color background*/
+
+    /*use this to set a gradient backound can be multiple colors*/
+    /*(to top,lightgreen,lightblue, darkblue); reverses the gradiant*/
+    /*(to left,lightgreen,lightblue, darkblue); makes the gradiant go from left to right to right does the oppsite*/
+    background:linear-gradient(lightgreen,lightblue, darkblue);
+    background: url("image.avif");
+    /*makes it so that the background dosent repeat doesnt stretch it*/
+    background-repeat: no-repeat;
+    /*makes it so that the backgrounf fits the screen in any case*/
+    background-attachment:fixed ;
+    /*attach the image to the center of screen*/
+    background-position: center;
+    /*Dynamically sizes the imaged based on the browser*/
+    background-size: cover;
+}
+h1{
+    background:linear-gradient(skyblue,white);
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+}
+p{
+    background:linear-gradient(skyblue,white);
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+}
