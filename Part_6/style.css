@@ -1,0 +1,13 @@
+/*
+* Any elements with float property will be taken out of the normal flow of the document 
+* Used to wrap elements around images
+* To stop floating from a certain point use clear
+* The code below makes it so that the images are floating and the paragraph follow the documents flow 
+*/
+img{
+    float: left;
+
+}
+p{
+    clear:left;
+}
