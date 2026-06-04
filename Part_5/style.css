@@ -1,0 +1,29 @@
+/*Margin is the space around an element, theres is always 8px margin in body*/
+/*padding is the space between content and the border, margin is the space outside of a border*/
+body{
+    
+    margin: 0px;
+}
+#box1{
+    border: 5px solid;
+    width: 250px;
+    height: 250px;
+    font-size: 22px;
+    background:yellow;
+    padding:50px;
+    /*doing this causes every element below box1 to shift 50pc down
+    *Using % instead of pixel will make it dynamically shift 50 % 
+    *Using auto instead of px will make it stick to the place you specify (margin-right:auto;)
+    *setting margin left and right to auto will make the object stick in the center of the screen horixontally
+    *The sintax margin: 50px 0px 0px 50px; top right bottom left;
+    */
+    margin: 50px 0px 0px 50px;
+}
+#box2{
+    border: 5px solid;
+    width: 250px;
+    height: 250px;
+    font-size: 22px;
+    background:orange;
+    
+}

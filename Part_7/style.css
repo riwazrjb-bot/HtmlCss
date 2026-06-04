@@ -1,0 +1,24 @@
+/*Position porperty can be used to format the layout of the element
+* absolute: If an element is positioned absolutely it will be taken out of original document flow, abs elemnts looks for any parents that is positioned non-statically if no parent it uses the viewpoint
+* realtive: move the element from some point of origin which is top left, moving the object will now shift it from the elements Original position rather. it can now cover other elements 
+* static: default will make no change 
+* sticky: Will make it stick to the specified area 
+* fixed: will make it fixed to the position of the view port 
+*/
+#box1{
+    border: 1px solid;
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    position: sticky;
+    top: 0px;
+} 
+#box2{
+    border: 1px solid;
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    position: absolute;
+    top: 50px;
+    left:50px;
+} 
