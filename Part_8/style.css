@@ -1,0 +1,27 @@
+a:link{
+    color:green;
+}
+a:visited{
+    color:grey;
+}
+a:hover{
+    color: mediumseagreen;
+}
+a:active{
+    color: yellow;
+}
+button{
+    padding:10px;
+    font-size: 13px;
+    color:white;
+    background-color: black;
+    border-radius: 5px;
+}
+button:hover{
+    color:black;
+    background-color: white;
+    border-width: opx;
+}
+button:active{
+    background-color: palegreen;
+}
